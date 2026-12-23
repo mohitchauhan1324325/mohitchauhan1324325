@@ -54,13 +54,9 @@ I enjoy working across frontend, backend, databases, and AI to turn ideas into f
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohitchauhan1324325&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&icon_color=7C3AED&text_color=FFFFFF"/>
+<img height="170" src="./profile/stats.svg"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitchauhan1324325&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=mohitchauhan1324325&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=7C3AED&currStreakLabel=00F7FF"/>
+<img height="170" src="./profile/top-langs.svg"/>
 
 </div>
 
