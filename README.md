@@ -5,19 +5,7 @@
 </div>
 
 ## 👨‍💻 About Me
-
-Hey, I'm **Mohit Chauhan** 👋
-
-I'm a software developer passionate about building useful products and solving real-world problems through technology.
-
-- ⚛️ Building full-stack applications using MERN Stack.
-- 🤖 Exploring AI, Agentic Applications and MCP.
-- 🧩 Practicing Data Structures & Algorithms.
-- 🌍 Contributing to Open Source.
-- 🇯🇵 Learning Japanese.
-
-I enjoy working across frontend, backend, databases, and AI to turn ideas into functional applications.
-
+Software Engineer focused on building full-stack web applications and AI-powered solutions. Skilled in C++, JavaScript, React, Node.js, and SQL, with a strong foundation in data structures, algorithms, and problem-solving. Passionate about open-source contributions, continuous learning, and building practical technology that solves real-world problems.
 ---
 
 ## 🧰 Tech Stack
