@@ -5,7 +5,7 @@
 </div>
 
 ## 👨‍💻 About Me
-SI’m a developer who enjoys turning complex problems into simple, meaningful solutions. I believe in learning by building, experimenting beyond the ordinary, and continuously improving through real-world challenges. Always curious, always creating, and never done learning.
+I’m a developer who enjoys turning complex problems into simple, meaningful solutions. I believe in learning by building, experimenting beyond the ordinary, and continuously improving through real-world challenges. Always curious, always creating, and never done learning.
 
 ---
 
