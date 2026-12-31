@@ -5,7 +5,8 @@
 </div>
 
 ## 👨‍💻 About Me
-Software Engineer focused on building full-stack web applications and AI-powered solutions. Skilled in C++, JavaScript, React, Node.js, and SQL, with a strong foundation in data structures, algorithms, and problem-solving. Passionate about open-source contributions, continuous learning, and building practical technology that solves real-world problems.
+SI’m a developer who enjoys turning complex problems into simple, meaningful solutions. I believe in learning by building, experimenting beyond the ordinary, and continuously improving through real-world challenges. Always curious, always creating, and never done learning.
+
 ---
 
 ## 🧰 Tech Stack
